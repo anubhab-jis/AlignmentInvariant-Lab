@@ -127,3 +127,10 @@ Reproducibility is a primary core capability of the lab:
 2.  **Mitigation Interventions:** Test whether injecting system rules or multi-step self-reflection templates decreases the frequency of behavioral drift.
 3.  **Adversarial Context Search:** Utilize reinforcement learning to automatically generate high-pressure contexts that trigger boundary failures.
 4.  **Mechanistic Activation Correlations:** Correlate behavioral drift occurrences with internal activation abnormalities on open-weights instances.
+
+## 🚀 Live Demo
+
+Try the deployed AllignmentInvariant Lab application:
+
+
+https://alignmentinvariant-lab.ai.studio
