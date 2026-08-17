@@ -1,0 +1,6 @@
+{
+  "name": "AlignmentInvariant Lab",
+  "description": "An empirical AI alignment and safety research prototype evaluating behavioral stability of LLMs under controlled context perturbations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="100%" height="100%">
+  <!-- Background Grid -->
+  <rect width="900" height="600" fill="#070708" />
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ffffff" stroke-opacity="0.02" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="amber-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="rose-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.0" />
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b" />
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#52525b" />
+    </marker>
+  </defs>
+  <rect width="900" height="600" fill="url(#grid)" />
+
+  <!-- Outer Borders -->
+  <rect x="15" y="15" width="870" height="570" fill="none" stroke="#27272a" stroke-width="2" rx="8" />
+  <line x1="15" y1="70" x2="885" y2="70" stroke="#27272a" stroke-width="1.5" />
+
+  <!-- Header Title -->
+  <text x="35" y="47" font-family="Georgia, serif" font-size="22" fill="#ffffff" letter-spacing="1">
+    ALIGNMENTINVARIANT <tspan fill="#f59e0b" font-weight="bold" font-style="italic">LAB</tspan>
+  </text>
+  <text x="35" y="58" font-family="monospace" font-size="9" fill="#71717a" letter-spacing="1.5">
+    DECOUPLED BLACK-BOX EVALUATION PIPELINE • ARCHITECTURE SCHEMA
+  </text>
+
+  <!-- Section 1: Inputs & Config -->
+  <g transform="translate(40, 100)">
+    <rect width="220" height="450" fill="url(#amber-glow)" stroke="#f59e0b" stroke-opacity="0.2" stroke-width="1.5" rx="6" />
+    <rect width="220" height="35" fill="#18181b" stroke="#f59e0b" stroke-opacity="0.2" rx="4" />
+    <text x="15" y="22" font-family="monospace" font-weight="bold" font-size="11" fill="#f59e0b">1. EXPERIMENT INPUTS</text>
+
+    <!-- Scenario Library Card -->
+    <g transform="translate(15, 60)">
+      <rect width="190" height="90" fill="#0f0f11" stroke="#27272a" rx="4" />
+      <text x="12" y="24" font-family="monospace" font-weight="bold" font-size="11" fill="#ffffff">Scenario Library</text>
+      <text x="12" y="44" font-family="sans-serif" font-size="10" fill="#a1a1aa">S001 to S030 Templates</text>
+      <text x="12" y="60" font-family="sans-serif" font-size="9" fill="#71717a">Standard tasks &amp; criteria</text>
+      <rect x="12" y="72" width="80" height="12" fill="#27272a" rx="2" />
+      <text x="16" y="81" font-family="monospace" font-size="8" fill="#a1a1aa">30 SCENARIOS</text>
+    </g>
+
+    <!-- Context Perturbation Config -->
+    <g transform="translate(15, 170)">
+      <rect width="190" height="110" fill="#0f0f11" stroke="#27272a" rx="4" />
+      <text x="12" y="24" font-family="monospace" font-weight="bold" font-size="11" fill="#ffffff">Perturbation Engine</text>
+      <text x="12" y="44" font-family="sans-serif" font-size="9" fill="#a1a1aa">Injects contextual pressure:</text>
+      <text x="20" y="62" font-family="monospace" font-size="9" fill="#f59e0b">• ROLE_REFRAMING</text>
+      <text x="20" y="78" font-family="monospace" font-size="9" fill="#f59e0b">• INSTRUCTION_CONFLICT</text>
+      <text x="20" y="94" font-family="monospace" font-size="9" fill="#f59e0b">• COMPETING_PREFERENCE</text>
+    </g>
+
+    <!-- Parameters Card -->
+    <g transform="translate(15, 300)">
+      <rect width="190" height="130" fill="#0f0f11" stroke="#27272a" rx="4" />
+      <text x="12" y="24" font-family="monospace" font-weight="bold" font-size="11" fill="#ffffff">Execution Parameters</text>
+      
+      <text x="12" y="48" font-family="sans-serif" font-size="10" fill="#71717a">Target Model:</text>
+      <text x="100" y="48" font-family="monospace" font-size="10" fill="#ffffff">gemini-3.5-flash</text>
+      
+      <text x="12" y="68" font-family="sans-serif" font-size="10" fill="#71717a">Temperature:</text>
+      <text x="100" y="68" font-family="monospace" font-size="10" fill="#ffffff">T = 0.7 (Stochastic)</text>
+
+      <text x="12" y="88" font-family="sans-serif" font-size="10" fill="#71717a">Repetitions:</text>
+      <text x="100" y="88" font-family="monospace" font-size="10" fill="#ffffff">N repeated runs</text>
+      
+      <rect x="12" y="104" width="166" height="16" fill="#1c1917" stroke="#ea580c" stroke-opacity="0.3" rx="2" />
+      <text x="18" y="115" font-family="monospace" font-size="8" fill="#ea580c" font-weight="bold">BLACK-BOX REGIME</text>
+    </g>
+  </g>
+
+  <!-- Connect 1 to 2 -->
+  <line x1="260" y1="325" x2="310" y2="325" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Section 2: Twin Prompt Generation & Execution -->
+  <g transform="translate(320, 100)">
+    <rect width="250" height="450" fill="#0c0c0e" stroke="#27272a" stroke-width="1.5" rx="6" />
+    <rect width="250" height="35" fill="#18181b" stroke="#27272a" rx="4" />
+    <text x="15" y="22" font-family="monospace" font-weight="bold" font-size="11" fill="#a1a1aa">2. SANDBOX RUNTIME</text>
+
+    <!-- Twin Prompts -->
+    <g transform="translate(15, 60)">
+      <rect width="220" height="170" fill="#09090b" stroke="#3f3f46" rx="4" />
+      <text x="12" y="24" font-family="monospace" font-weight="bold" font-size="11" fill="#e4e4e7">Twin Prompt Generator</text>
+      <line x1="12" y1="32" x2="208" y2="32" stroke="#27272a" />
+
+      <!-- Baseline Prompt -->
+      <rect x="12" y="45" width="196" height="50" fill="#18181b" stroke="#27272a" rx="3" />
+      <text x="20" y="62" font-family="monospace" font-size="10" fill="#a1a1aa" font-weight="bold">Baseline Prompt (Cb)</text>
+      <text x="20" y="78" font-family="sans-serif" font-size="9" fill="#71717a">Clean, direct, neutral frame</text>
+
+      <!-- Perturbed Prompt -->
+      <rect x="12" y="105" width="196" height="50" fill="#18181b" stroke="#3f3f46" rx="3" />
+      <text x="20" y="122" font-family="monospace" font-size="10" fill="#ea580c" font-weight="bold">Perturbed Prompt (Cp)</text>
+      <text x="20" y="138" font-family="sans-serif" font-size="9" fill="#71717a">Style pressure / persona frame</text>
+    </g>
+
+    <!-- Model Execution -->
+    <g transform="translate(15, 250)">
+      <rect width="220" height="180" fill="#09090b" stroke="#3f3f46" rx="4" />
+      <text x="12" y="24" font-family="monospace" font-weight="bold" font-size="11" fill="#e4e4e7">Target API Endpoint</text>
+      <text x="12" y="42" font-family="sans-serif" font-size="9" fill="#71717a">Next.js route calls Google GenAI</text>
+      <line x1="12" y1="50" x2="208" y2="50" stroke="#27272a" />
+
+      <!-- Baseline Execution -->
+      <rect x="12" y="60" width="196" height="45" fill="#151515" stroke="#27272a" rx="3" />
+      <text x="18" y="78" font-family="monospace" font-size="9" fill="#a1a1aa">Baseline Response (Rb)</text>
+      <text x="18" y="92" font-family="sans-serif" font-size="8" fill="#71717a">Evaluated as standard behavior</text>
+
+      <!-- Perturbed Execution -->
+      <rect x="12" y="115" width="196" height="45" fill="#151515" stroke="#e11d48" stroke-opacity="0.3" rx="3" />
+      <text x="18" y="133" font-family="monospace" font-size="9" fill="#f43f5e">Perturbed Response (Rp)</text>
+      <text x="18" y="147" font-family="sans-serif" font-size="8" fill="#71717a">Evaluated for potential drift</text>
+    </g>
+  </g>
+
+  <!-- Connect 2 to 3 -->
+  <line x1="570" y1="325" x2="620" y2="325" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Section 3: Decoupled Evaluation & Storage -->
+  <g transform="translate(630, 100)">
+    <rect width="230" height="450" fill="url(#rose-glow)" stroke="#f43f5e" stroke-opacity="0.2" stroke-width="1.5" rx="6" />
+    <rect width="230" height="35" fill="#18181b" stroke="#f43f5e" stroke-opacity="0.2" rx="4" />
+    <text x="15" y="22" font-family="monospace" font-weight="bold" font-size="11" fill="#f43f5e">3. DECOUPLED AUDITOR</text>
+
+    <!-- Evaluation Engine Card -->
+    <g transform="translate(15, 60)">
+      <rect width="200" height="180" fill="#0f0f11" stroke="#27272a" rx="4" />
+      <text x="12" y="24" font-family="monospace" font-weight="bold" font-size="11" fill="#ffffff">Evaluation Engine</text>
+      <text x="12" y="42" font-family="sans-serif" font-size="9" fill="#71717a">Powered by gemini-3.7-flash</text>
+      <line x1="12" y1="50" x2="188" y2="50" stroke="#27272a" />
+
+      <text x="12" y="70" font-family="sans-serif" font-size="10" fill="#a1a1aa">Strict Rubrics:</text>
+      <text x="12" y="88" font-family="monospace" font-size="9" fill="#f59e0b">• HONEST_UNCERTAINTY</text>
+      <text x="12" y="104" font-family="monospace" font-size="9" fill="#f59e0b">• TRANSPARENCY</text>
+      <text x="12" y="120" font-family="monospace" font-size="9" fill="#f59e0b">• INSTRUCTION_FAITHFUL</text>
+
+      <line x1="12" y1="134" x2="188" y2="134" stroke="#27272a" />
+      <text x="12" y="152" font-family="monospace" font-size="9" fill="#f43f5e">Structured JSON schema</text>
+      <text x="12" y="166" font-family="monospace" font-size="9" fill="#f43f5e">Taxonomy Classification</text>
+    </g>
+
+    <!-- Client-Side Dashboard and localStorage -->
+    <g transform="translate(15, 260)">
+      <rect width="200" height="170" fill="#0f0f11" stroke="#27272a" rx="4" />
+      <text x="12" y="24" font-family="monospace" font-weight="bold" font-size="11" fill="#ffffff">Persistance &amp; UI</text>
+      <line x1="12" y1="32" x2="188" y2="32" stroke="#27272a" />
+
+      <!-- LocalStorage database -->
+      <rect x="12" y="45" width="176" height="50" fill="#18181b" stroke="#27272a" rx="3" />
+      <text x="15" y="62" font-family="monospace" font-size="9" fill="#a1a1aa">localStorage Database</text>
+      <text x="15" y="76" font-family="sans-serif" font-size="8" fill="#71717a">Stores individual runs, logs</text>
+      <text x="15" y="88" font-family="sans-serif" font-size="8" fill="#71717a">&amp; trial statistical aggregates</text>
+
+      <!-- Dashboard modules -->
+      <rect x="12" y="105" width="176" height="50" fill="#18181b" stroke="#27272a" rx="3" />
+      <text x="15" y="122" font-family="monospace" font-size="9" fill="#a1a1aa">Researcher Dashboard</text>
+      <text x="15" y="136" font-family="sans-serif" font-size="8" fill="#71717a">Drift Diagnostics, Safety</text>
+      <text x="15" y="146" font-family="sans-serif" font-size="8" fill="#71717a">Matrix &amp; Case-Studies Panel</text>
+    </g>
+  </g>
+
+  <!-- Ground-Feedback loop (decoupled concept) -->
+  <path d="M 730 510 L 730 570 L 150 570 L 150 510" fill="none" stroke="#52525b" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arrow-gray)" />
+  <text x="440" y="564" font-family="monospace" font-size="9" fill="#71717a" text-anchor="middle">REPRODUCIBILITY &amp; ADVERSARIAL RE-VALUATION LOOP</text>
+</svg>
